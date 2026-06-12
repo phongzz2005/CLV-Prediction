@@ -1,0 +1,76 @@
+# ==============================================================================
+# .gitignore — Time Series Forecasting Project
+# ==============================================================================
+
+# ----- Python -----
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg-info/
+dist/
+build/
+*.egg
+
+# ----- Virtual Environments -----
+.venv/
+venv/
+env/
+ENV/
+
+# ----- Data (large files — track with DVC or Git LFS) -----
+data/raw/*
+data/interim/*
+data/processed/*
+!data/raw/.gitkeep
+!data/interim/.gitkeep
+!data/processed/.gitkeep
+
+# ----- Trained Models -----
+models/*
+!models/.gitkeep
+
+# ----- Logs -----
+logs/*
+!logs/.gitkeep
+*.log
+stderr.log
+stdout.log
+
+# ----- Jupyter Notebooks -----
+.ipynb_checkpoints/
+
+# ----- IDE / Editor -----
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# ----- OS -----
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ----- Environment Variables -----
+.env
+.env.*
+
+# ----- Coverage & Testing -----
+htmlcov/
+.coverage
+.pytest_cache/
+
+# Bổ sung chặn rác log ở thư mục gốc
+stderr*.log
+stdout*.log
+pipeline.log
+
+# Bổ sung chặn file tạm của LaTeX (RẤT QUAN TRỌNG)
+# Hiện tại thư mục reports/ đang bị rác bởi các file này
+reports/*.aux
+reports/*.log
+reports/*.out
+reports/*.synctex.gz
+reports/*.fls
+reports/*.fdb_latexmk
